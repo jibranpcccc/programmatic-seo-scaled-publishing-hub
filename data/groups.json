@@ -1,5 +1,23 @@
 [
   {
+    "id": "programmatic-seo-scaled-publishing-hub-discord-18",
+    "title": "SEO & Webmaster Hub Discord",
+    "platform": "Discord",
+    "category": "Search Ranking",
+    "memberCount": "38,000+ members",
+    "description": "Discussions on SERP volatility, Google core updates, internal link matrices, and schema optimization.",
+    "joinUrl": "https://discord.gg/seo",
+    "tags": [
+      "seo",
+      "serp",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "id": "programmatic-seo-scaled-publishing-hub-discord-17",
     "title": "Marketing Professionals Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -908,23 +926,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-18"
-  },
-  {
-    "id": "programmatic-seo-scaled-publishing-hub-discord-18",
-    "title": "SEO & Webmaster Hub Discord",
-    "platform": "Discord",
-    "category": "Search Ranking",
-    "memberCount": "38,000+ members",
-    "description": "Discussions on SERP volatility, Google core updates, internal link matrices, and schema optimization.",
-    "joinUrl": "https://discord.gg/seo",
-    "tags": [
-      "seo",
-      "serp",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "programmatic-seo-scaled-publishing-hub-discord-19",
